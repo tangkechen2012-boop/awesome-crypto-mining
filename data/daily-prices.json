@@ -1,10 +1,10 @@
 {
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "miners": [
     {
       "slug": "goldshell-sc5-pro-ii-ultra-blake2b-miner-24ths",
       "name": "Goldshell SC5 PRO II Ultra Blake2B Miner 24TH/s",
-      "new_price_usd": 4900.0,
+      "new_price_usd": 4000.0,
       "used_price_usd": null,
       "used_source": null
     },
