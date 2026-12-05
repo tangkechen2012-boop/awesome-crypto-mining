@@ -1,6 +1,20 @@
 {
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "miners": [
+    {
+      "slug": "microbt-whatsminer-m70s-bitcoin-miner-248ths",
+      "name": "MicroBT WhatsMiner M70S Bitcoin Miner 248TH/s",
+      "new_price_usd": 3199.0,
+      "used_price_usd": null,
+      "used_source": null
+    },
+    {
+      "slug": "microbt-whatsminer-m70-bitcoin-miner-220ths",
+      "name": "MicroBT WhatsMiner M70 Bitcoin Miner 220TH/s",
+      "new_price_usd": 2999.0,
+      "used_price_usd": null,
+      "used_source": null
+    },
     {
       "slug": "goldshell-sc5-pro-ii-ultra-blake2b-miner-24ths",
       "name": "Goldshell SC5 PRO II Ultra Blake2B Miner 24TH/s",
@@ -1411,7 +1425,7 @@
     {
       "slug": "bitmain-antminer-z15-pro-zcash-miner",
       "name": "Bitmain Antminer Z15 Pro Zcash Miner",
-      "new_price_usd": 5800.0,
+      "new_price_usd": 4700.0,
       "used_price_usd": null,
       "used_source": null
     },
