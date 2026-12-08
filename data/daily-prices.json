@@ -1,6 +1,13 @@
 {
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "miners": [
+    {
+      "slug": "vimu-z1-mini-zcash-zec-55k-solo-miner",
+      "name": "VIMU Z1 MINI Zcash (ZEC) 55K Solo Miner",
+      "new_price_usd": 990.0,
+      "used_price_usd": null,
+      "used_source": null
+    },
     {
       "slug": "microbt-whatsminer-m70s-bitcoin-miner-248ths",
       "name": "MicroBT WhatsMiner M70S Bitcoin Miner 248TH/s",
@@ -18,7 +25,7 @@
     {
       "slug": "goldshell-sc5-pro-ii-ultra-blake2b-miner-24ths",
       "name": "Goldshell SC5 PRO II Ultra Blake2B Miner 24TH/s",
-      "new_price_usd": 3500.0,
+      "new_price_usd": 2500.0,
       "used_price_usd": null,
       "used_source": null
     },
@@ -186,7 +193,7 @@
     {
       "slug": "goldshell-sc5-pro-ii-siacoin-miner-14ths",
       "name": "Goldshell SC5 Pro II Siacoin Miner 14TH/s",
-      "new_price_usd": 2800.0,
+      "new_price_usd": 1500.0,
       "used_price_usd": null,
       "used_source": null
     },
@@ -1222,7 +1229,7 @@
     {
       "slug": "ibelink-bm-s3-blake2b-miner-19ths",
       "name": "iBeLink BM-S3 Blake2B Miner 19Th/s",
-      "new_price_usd": 3500.0,
+      "new_price_usd": 2500.0,
       "used_price_usd": null,
       "used_source": null
     },
@@ -1236,7 +1243,7 @@
     {
       "slug": "goldshell-sc5-pro-siacoin-miner-11ths",
       "name": "Goldshell SC5 Pro Siacoin Miner 11TH/s",
-      "new_price_usd": 2800.0,
+      "new_price_usd": 1500.0,
       "used_price_usd": null,
       "used_source": null
     },
