@@ -1,14 +1,13 @@
 # 💰 Coin Prices
 
-> **Last updated:** 2026-12-07 | **Source:** CoinGecko
+> **Last updated:** 2026-12-08 | **Source:** CoinGecko
 
 <!-- AUTO-UPDATED BY GITHUB ACTIONS -->
 
 | Coin | Algorithm | Price (USD) | 24h Volume | Market Cap | Details |
 |------|-----------|-------------|------------|------------|---------|
-| BTC | SHA-256 | $47,583.00 | $50.1B | $957.7B | [View](coins/bitcoin.md) |
-| ZEC | Equihash | $814.3400 | $1.1B | $13.9B | [View](coins/zcash.md) |
-| XMR | RandomX | $315.8900 | $45.4M | $5.9B | [View](coins/monero.md) |
-| KAS | kHeavyHash | $0.026329 | $18.6M | $732.7M | [View](coins/kaspa.md) |
-| ETC | ETHash | $4.8000 | $26.6M | $764.5M | [View](coins/ethereum-classic.md) |
-| LTC | Scrypt | $34.8900 | $309.1M | $2.7B | [View](coins/litecoin.md) |
+| BTC | SHA-256 | $47,849.00 | $38.5B | $961.1B | [View](coins/bitcoin.md) |
+| ZEC | Equihash | $759.7800 | $809.7M | $13.0B | [View](coins/zcash.md) |
+| XMR | RandomX | $343.3300 | $42.2M | $6.5B | [View](coins/monero.md) |
+| KAS | kHeavyHash | $0.028786 | $14.0M | $801.8M | [View](coins/kaspa.md) |
+| ETC | ETHash | $4.8200 | $18.1M | $767.9M | [View](coins/ethereum-classic.md) |
