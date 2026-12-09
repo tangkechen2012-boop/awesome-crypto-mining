@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "miners": [
     {
       "slug": "vimu-z1-mini-zcash-zec-55k-solo-miner",
       "name": "VIMU Z1 MINI Zcash (ZEC) 55K Solo Miner",
-      "new_price_usd": 990.0,
+      "new_price_usd": 850.0,
       "used_price_usd": null,
       "used_source": null
     },
