@@ -1,15 +1,15 @@
 {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "electricity_cost_kwh": 0.06,
   "total_miners": 300,
-  "profitable_miners": 37,
+  "profitable_miners": 34,
   "miners": [
     {
       "slug": "ibelink-bm-s3-blake2b-miner-25ths",
       "name": "iBeLink BM-S3+ Blake2B Miner 25Th/s",
       "coin": "BTCB2",
-      "daily_profit_usd": 32.28,
-      "monthly_profit_usd": 968.4,
+      "daily_profit_usd": 26.49,
+      "monthly_profit_usd": 794.7,
       "hashrate": "25Th",
       "power_w": 3400
     },
@@ -17,17 +17,26 @@
       "slug": "goldshell-sc5-pro-ii-ultra-blake2b-miner-24ths",
       "name": "Goldshell SC5 PRO II Ultra Blake2B Miner 24TH/s",
       "coin": "BTCB2",
-      "daily_profit_usd": 26.16,
-      "monthly_profit_usd": 784.8,
+      "daily_profit_usd": 20.6,
+      "monthly_profit_usd": 618.0,
       "hashrate": "24Th",
       "power_w": 5780
+    },
+    {
+      "slug": "bitmain-antminer-z15-pro-zcash-miner",
+      "name": "Bitmain Antminer Z15 Pro Zcash Miner",
+      "coin": "ZEC",
+      "daily_profit_usd": 20.34,
+      "monthly_profit_usd": 610.2,
+      "hashrate": "840kSol",
+      "power_w": 2780
     },
     {
       "slug": "ibelink-bm-s3-blake2b-miner-19ths",
       "name": "iBeLink BM-S3 Blake2B Miner 19Th/s",
       "coin": "BTCB2",
-      "daily_profit_usd": 23.54,
-      "monthly_profit_usd": 706.2,
+      "daily_profit_usd": 19.14,
+      "monthly_profit_usd": 574.2,
       "hashrate": "19Th",
       "power_w": 3100
     },
@@ -35,53 +44,26 @@
       "slug": "goldshell-sc6-se-17ths-with-220v-with-power-supply",
       "name": "Goldshell SC6 SE 17Th/s with 220V With Power Supply",
       "coin": "BTCB2",
-      "daily_profit_usd": 20.0,
-      "monthly_profit_usd": 600.0,
+      "daily_profit_usd": 16.06,
+      "monthly_profit_usd": 481.8,
       "hashrate": "17Th",
       "power_w": 3330
-    },
-    {
-      "slug": "bitmain-antminer-z15-pro-zcash-miner",
-      "name": "Bitmain Antminer Z15 Pro Zcash Miner",
-      "coin": "ZEC",
-      "daily_profit_usd": 19.2,
-      "monthly_profit_usd": 576.0,
-      "hashrate": "840kSol",
-      "power_w": 2780
     },
     {
       "slug": "goldshell-sc5-pro-ii-siacoin-miner-14ths",
       "name": "Goldshell SC5 Pro II Siacoin Miner 14TH/s",
       "coin": "BTCB2",
-      "daily_profit_usd": 15.4,
-      "monthly_profit_usd": 462.0,
+      "daily_profit_usd": 12.15,
+      "monthly_profit_usd": 364.5,
       "hashrate": "14Th",
       "power_w": 3300
-    },
-    {
-      "slug": "ibelink-bm-s1-max-siacoin-miner-12ths",
-      "name": "iBeLink BM S1 Max Siacoin Miner 12TH/S",
-      "coin": "BTCB2",
-      "daily_profit_usd": 12.58,
-      "monthly_profit_usd": 377.4,
-      "hashrate": "12Th",
-      "power_w": 3150
-    },
-    {
-      "slug": "goldshell-sc5-pro-siacoin-miner-11ths",
-      "name": "Goldshell SC5 Pro Siacoin Miner 11TH/s",
-      "coin": "BTCB2",
-      "daily_profit_usd": 11.66,
-      "monthly_profit_usd": 349.8,
-      "hashrate": "11Th",
-      "power_w": 2820
     },
     {
       "slug": "bitmain-antminer-z15k-zcash-miner",
       "name": "Bitmain Antminer Z15K Zcash Miner",
       "coin": "ZEC",
-      "daily_profit_usd": 10.57,
-      "monthly_profit_usd": 317.1,
+      "daily_profit_usd": 11.28,
+      "monthly_profit_usd": 338.4,
       "hashrate": "525kSol",
       "power_w": 2483
     },
@@ -89,17 +71,35 @@
       "slug": "bitmain-antminer-z15-420-ksols-zcash-miner",
       "name": "Bitmain Antminer Z15 420 KSol/s Zcash Miner",
       "coin": "ZEC",
-      "daily_profit_usd": 9.37,
-      "monthly_profit_usd": 281.1,
+      "daily_profit_usd": 9.94,
+      "monthly_profit_usd": 298.2,
       "hashrate": "420kSol",
       "power_w": 1510
+    },
+    {
+      "slug": "ibelink-bm-s1-max-siacoin-miner-12ths",
+      "name": "iBeLink BM S1 Max Siacoin Miner 12TH/S",
+      "coin": "BTCB2",
+      "daily_profit_usd": 9.8,
+      "monthly_profit_usd": 294.0,
+      "hashrate": "12Th",
+      "power_w": 3150
+    },
+    {
+      "slug": "goldshell-sc5-pro-siacoin-miner-11ths",
+      "name": "Goldshell SC5 Pro Siacoin Miner 11TH/s",
+      "coin": "BTCB2",
+      "daily_profit_usd": 9.11,
+      "monthly_profit_usd": 273.3,
+      "hashrate": "11Th",
+      "power_w": 2820
     },
     {
       "slug": "ibelink-bm-s1-siacoin-miner-68ths",
       "name": "iBeLink BM-S1 Siacoin Miner 6.8TH/S",
       "coin": "BTCB2",
-      "daily_profit_usd": 6.04,
-      "monthly_profit_usd": 181.2,
+      "daily_profit_usd": 4.47,
+      "monthly_profit_usd": 134.1,
       "hashrate": "6.8Th",
       "power_w": 2350
     },
@@ -107,8 +107,8 @@
       "slug": "goldshell-sc-lite-siacoin-miner-44ths",
       "name": "Goldshell SC Lite Siacoin Miner 4.4TH/s",
       "coin": "BTCB2",
-      "daily_profit_usd": 5.01,
-      "monthly_profit_usd": 150.3,
+      "daily_profit_usd": 3.99,
+      "monthly_profit_usd": 119.7,
       "hashrate": "4.4Th",
       "power_w": 950
     },
@@ -140,20 +140,11 @@
       "power_w": 5340
     },
     {
-      "slug": "goldshell-sc-box-ii-siacoin-miner-19ths",
-      "name": "Goldshell SC-Box II Siacoin Miner 1.9TH/S",
-      "coin": "BTCB2",
-      "daily_profit_usd": 2.18,
-      "monthly_profit_usd": 65.4,
-      "hashrate": "1.9Th",
-      "power_w": 400
-    },
-    {
       "slug": "jasminer-x44-p-ethereum-classic-miner-234ghs",
       "name": "Jasminer X44-P Ethereum Classic Miner 23.4Gh/s",
       "coin": "ETC",
-      "daily_profit_usd": 2.04,
-      "monthly_profit_usd": 61.2,
+      "daily_profit_usd": 1.85,
+      "monthly_profit_usd": 55.5,
       "hashrate": "23.4Gh",
       "power_w": 2550
     },
@@ -167,11 +158,20 @@
       "power_w": 3625
     },
     {
+      "slug": "goldshell-sc-box-ii-siacoin-miner-19ths",
+      "name": "Goldshell SC-Box II Siacoin Miner 1.9TH/S",
+      "coin": "BTCB2",
+      "daily_profit_usd": 1.74,
+      "monthly_profit_usd": 52.2,
+      "hashrate": "1.9Th",
+      "power_w": 400
+    },
+    {
       "slug": "bitmain-antminer-s23-hyd-bitcoin-miner-580th",
       "name": "Bitmain Antminer S23 Hyd Bitcoin Miner 580TH",
       "coin": "BTC+FB+NMC",
-      "daily_profit_usd": 1.6,
-      "monthly_profit_usd": 48.0,
+      "daily_profit_usd": 1.61,
+      "monthly_profit_usd": 48.3,
       "hashrate": "580Th",
       "power_w": 5510
     },
@@ -188,8 +188,8 @@
       "slug": "bitmain-antminer-ks7-kaspa-miner-36ths",
       "name": "Bitmain Antminer KS7 Kaspa Miner 36Th/s",
       "coin": "KAS",
-      "daily_profit_usd": 1.39,
-      "monthly_profit_usd": 41.7,
+      "daily_profit_usd": 1.36,
+      "monthly_profit_usd": 40.8,
       "hashrate": "36Th",
       "power_w": 2772
     },
@@ -197,8 +197,8 @@
       "slug": "vimu-z1-mini-zcash-zec-55k-solo-miner",
       "name": "VIMU Z1 MINI Zcash (ZEC) 55K Solo Miner",
       "coin": "ZEC",
-      "daily_profit_usd": 1.16,
-      "monthly_profit_usd": 34.8,
+      "daily_profit_usd": 1.23,
+      "monthly_profit_usd": 36.9,
       "hashrate": "55kSol",
       "power_w": 235
     },
@@ -206,8 +206,8 @@
       "slug": "bitmain-antminer-l11-hyd-2u-35g-litecoin-dogecoin-miner",
       "name": "Bitmain Antminer L11 Hyd 2U 35G Litecoin & Dogecoin Miner",
       "coin": "LTC+DOGE+BEL+LKY+PEP+JKC+DINGO+SOQUCOIN",
-      "daily_profit_usd": 1.13,
-      "monthly_profit_usd": 33.9,
+      "daily_profit_usd": 1.11,
+      "monthly_profit_usd": 33.3,
       "hashrate": "35Gh",
       "power_w": 5775
     },
@@ -215,8 +215,8 @@
       "slug": "bitmain-antminer-l11-hyd-2u-35g-litecoin-dogecoin-miner",
       "name": "Bitmain Antminer L11 Hyd 2U 35G Litecoin & Dogecoin Miner",
       "coin": "LTC+DOGE+BEL+LKY+PEP+JKC+DINGO+SOQUCOIN",
-      "daily_profit_usd": 1.13,
-      "monthly_profit_usd": 33.9,
+      "daily_profit_usd": 1.11,
+      "monthly_profit_usd": 33.3,
       "hashrate": "35Gh",
       "power_w": 5775
     },
@@ -224,8 +224,8 @@
       "slug": "goldshell-hs-box-ii-handshake-miner-12ths",
       "name": "Goldshell HS-Box II Handshake Miner 1.2Th/s",
       "coin": "BTCB2",
-      "daily_profit_usd": 1.09,
-      "monthly_profit_usd": 32.7,
+      "daily_profit_usd": 0.82,
+      "monthly_profit_usd": 24.6,
       "hashrate": "1.2Th",
       "power_w": 400
     },
@@ -233,8 +233,8 @@
       "slug": "goldshell-sc-box-siacoin-miner-900ghs",
       "name": "Goldshell SC-Box Siacoin Miner 900Gh/s",
       "coin": "BTCB2",
-      "daily_profit_usd": 1.01,
-      "monthly_profit_usd": 30.3,
+      "daily_profit_usd": 0.8,
+      "monthly_profit_usd": 24.0,
       "hashrate": "900Gh",
       "power_w": 200
     },
@@ -242,19 +242,10 @@
       "slug": "bitmain-antminer-l11-hu6-litecoin-dogecoin-miner",
       "name": "Bitmain Antminer L11 HU6 Litecoin & Dogecoin Miner",
       "coin": "LTC+DOGE+BEL+LKY+PEP+JKC+DINGO+SOQUCOIN",
-      "daily_profit_usd": 0.62,
-      "monthly_profit_usd": 18.6,
+      "daily_profit_usd": 0.61,
+      "monthly_profit_usd": 18.3,
       "hashrate": "33Gh",
       "power_w": 5676
-    },
-    {
-      "slug": "goldshell-hs6-hns-siacoin-miner",
-      "name": "Goldshell HS6 HNS & Siacoin Miner",
-      "coin": "BTCB2",
-      "daily_profit_usd": 0.44,
-      "monthly_profit_usd": 13.2,
-      "hashrate": "4.3Th",
-      "power_w": 3250
     },
     {
       "slug": "bitmain-antminer-l11-pro-litecoin-dogecoin-miner",
@@ -269,19 +260,10 @@
       "slug": "volcminer-d3-litecoin-dogecoin-miner",
       "name": "VolcMiner D3 Litecoin & Dogecoin Miner",
       "coin": "LTC+DOGE+BEL+LKY+PEP+JKC+DINGO+SOQUCOIN",
-      "daily_profit_usd": 0.11,
-      "monthly_profit_usd": 3.3,
+      "daily_profit_usd": 0.1,
+      "monthly_profit_usd": 3.0,
       "hashrate": "20Gh",
       "power_w": 3580
-    },
-    {
-      "slug": "ipollo-v2-ethw-etc-miner-10ghs",
-      "name": "iPollo V2 ETHW & ETC Miner 10Gh/s",
-      "coin": "ETC",
-      "daily_profit_usd": 0.08,
-      "monthly_profit_usd": 2.4,
-      "hashrate": "10Gh",
-      "power_w": 1500
     },
     {
       "slug": "bitaxe-supra-hex-701-42ths-bitcoin-miner",
@@ -311,20 +293,11 @@
       "power_w": 1700
     },
     {
-      "slug": "goldshell-xt-box-xtm-tari-miner-580ghs",
-      "name": "Goldshell XT BOX XTM (Tari) Miner 580Gh/s",
-      "coin": "XTM",
-      "daily_profit_usd": 0.04,
-      "monthly_profit_usd": 1.2,
-      "hashrate": "580Gh",
-      "power_w": 400
-    },
-    {
       "slug": "ipollo-v2x-ethw-etc-miner-1200mhs",
       "name": "iPollo V2X ETHW & ETC Miner 1200Mh/s",
       "coin": "ETC",
-      "daily_profit_usd": 0.04,
-      "monthly_profit_usd": 1.2,
+      "daily_profit_usd": 0.03,
+      "monthly_profit_usd": 0.9,
       "hashrate": "1.2Gh",
       "power_w": 165
     },
