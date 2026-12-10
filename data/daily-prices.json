@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "miners": [
     {
       "slug": "vimu-z1-mini-zcash-zec-55k-solo-miner",
@@ -39,7 +39,7 @@
     {
       "slug": "bitmain-antminer-z15k-zcash-miner",
       "name": "Bitmain Antminer Z15K Zcash Miner",
-      "new_price_usd": 4300.0,
+      "new_price_usd": 3000.0,
       "used_price_usd": null,
       "used_source": null
     },
@@ -2090,7 +2090,7 @@
     {
       "slug": "antminer-k7-ckb-miner-635ths",
       "name": "Antminer K7 CKB Miner 63.5Th/s",
-      "new_price_usd": 1500.0,
+      "new_price_usd": 1000.0,
       "used_price_usd": null,
       "used_source": null
     },
