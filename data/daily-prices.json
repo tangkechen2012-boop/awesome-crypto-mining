@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "miners": [
     {
       "slug": "vimu-z1-mini-zcash-zec-55k-solo-miner",
@@ -179,7 +179,7 @@
     {
       "slug": "bitmain-antminer-s23e-u2h-bitcoin-miner-865ths",
       "name": "Bitmain Antminer S23e U2H Bitcoin Miner 865TH/S",
-      "new_price_usd": 9550.0,
+      "new_price_usd": 8650.0,
       "used_price_usd": null,
       "used_source": null
     },
