@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "miners": [
     {
       "slug": "vimu-z1-mini-zcash-zec-55k-solo-miner",
@@ -655,7 +655,7 @@
     {
       "slug": "canaan-avalon-q-90ths-bitcoin-miner",
       "name": "Canaan Avalon Q 90TH/s Bitcoin Miner",
-      "new_price_usd": 1399.0,
+      "new_price_usd": 1390.0,
       "used_price_usd": null,
       "used_source": null
     },
@@ -1432,7 +1432,7 @@
     {
       "slug": "bitmain-antminer-z15-pro-zcash-miner",
       "name": "Bitmain Antminer Z15 Pro Zcash Miner",
-      "new_price_usd": 4700.0,
+      "new_price_usd": 4500.0,
       "used_price_usd": null,
       "used_source": null
     },
