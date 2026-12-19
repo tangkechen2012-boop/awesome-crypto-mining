@@ -1,6 +1,13 @@
 {
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "miners": [
+    {
+      "slug": "goldshell-z1-max-zcash-miner",
+      "name": "Goldshell Z1 MAX Zcash Miner",
+      "new_price_usd": 6699.0,
+      "used_price_usd": null,
+      "used_source": null
+    },
     {
       "slug": "vimu-z1-mini-zcash-zec-55k-solo-miner",
       "name": "VIMU Z1 MINI Zcash (ZEC) 55K Solo Miner",
