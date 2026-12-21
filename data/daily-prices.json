@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "miners": [
     {
       "slug": "goldshell-z1-max-zcash-miner",
@@ -32,7 +32,7 @@
     {
       "slug": "goldshell-sc5-pro-ii-ultra-blake2b-miner-24ths",
       "name": "Goldshell SC5 PRO II Ultra Blake2B Miner 24TH/s",
-      "new_price_usd": 2500.0,
+      "new_price_usd": 3000.0,
       "used_price_usd": null,
       "used_source": null
     },
@@ -200,7 +200,7 @@
     {
       "slug": "goldshell-sc5-pro-ii-siacoin-miner-14ths",
       "name": "Goldshell SC5 Pro II Siacoin Miner 14TH/s",
-      "new_price_usd": 1500.0,
+      "new_price_usd": 1800.0,
       "used_price_usd": null,
       "used_source": null
     },
@@ -1250,7 +1250,7 @@
     {
       "slug": "goldshell-sc5-pro-siacoin-miner-11ths",
       "name": "Goldshell SC5 Pro Siacoin Miner 11TH/s",
-      "new_price_usd": 1500.0,
+      "new_price_usd": 1800.0,
       "used_price_usd": null,
       "used_source": null
     },
