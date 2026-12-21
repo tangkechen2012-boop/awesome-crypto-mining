@@ -1,29 +1,21 @@
 {
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "coins": [
     {
       "symbol": "BTC",
       "name": "Bitcoin",
       "algo": "SHA-256",
-      "price_usd": 46425,
-      "volume_usd": 15832810149.725155,
-      "market_cap_usd": 934380727579.1552
+      "price_usd": 45868,
+      "volume_usd": 19303085610.052414,
+      "market_cap_usd": 923040326410.7657
     },
     {
       "symbol": "ZEC",
       "name": "Zcash",
       "algo": "Equihash",
-      "price_usd": 668.13,
-      "volume_usd": 289456742.48071355,
-      "market_cap_usd": 11427006837.835707
-    },
-    {
-      "symbol": "XMR",
-      "name": "Monero",
-      "algo": "RandomX",
-      "price_usd": 374.74,
-      "volume_usd": 40568002.45539373,
-      "market_cap_usd": 7060099836.969981
+      "price_usd": 653.84,
+      "volume_usd": 378664581.60984457,
+      "market_cap_usd": 11165529061.712124
     }
   ]
 }
