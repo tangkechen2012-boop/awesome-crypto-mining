@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "miners": [
     {
       "slug": "goldshell-z1-max-zcash-miner",
@@ -102,7 +102,7 @@
     {
       "slug": "bitmain-antminer-s21plus-bitcoin-miner",
       "name": "Bitmain Antminer S21+Plus Bitcoin Miner",
-      "new_price_usd": 1700.0,
+      "new_price_usd": 1690.0,
       "used_price_usd": null,
       "used_source": null
     },
@@ -515,7 +515,7 @@
     {
       "slug": "bitmain-antminer-s23-hyd-bitcoin-miner-580th",
       "name": "Bitmain Antminer S23 Hyd Bitcoin Miner 580TH",
-      "new_price_usd": 15800.0,
+      "new_price_usd": 10500.0,
       "used_price_usd": null,
       "used_source": null
     },
@@ -662,7 +662,7 @@
     {
       "slug": "canaan-avalon-q-90ths-bitcoin-miner",
       "name": "Canaan Avalon Q 90TH/s Bitcoin Miner",
-      "new_price_usd": 1390.0,
+      "new_price_usd": 1180.0,
       "used_price_usd": null,
       "used_source": null
     },
@@ -676,7 +676,7 @@
     {
       "slug": "antminer-s19-xp-hydro-279ths-bitcoin-miner",
       "name": "Antminer S19 XP+ Hydro 279TH/s Bitcoin Miner",
-      "new_price_usd": 1200.0,
+      "new_price_usd": 1100.0,
       "used_price_usd": null,
       "used_source": null
     },
@@ -872,7 +872,7 @@
     {
       "slug": "bitmain-antminer-s21-hyd-bitcoin-miner-319ths",
       "name": "Bitmain Antminer S21+ Hyd Bitcoin Miner 319TH/s",
-      "new_price_usd": 2300.0,
+      "new_price_usd": 2150.0,
       "used_price_usd": null,
       "used_source": null
     },
@@ -1075,7 +1075,7 @@
     {
       "slug": "bitmain-antminer-s21-xp-bitcoin-miner-270ths",
       "name": "Bitmain Antminer S21 XP Bitcoin Miner 270TH/S",
-      "new_price_usd": 3100.0,
+      "new_price_usd": 2900.0,
       "used_price_usd": null,
       "used_source": null
     },
@@ -1271,7 +1271,7 @@
     {
       "slug": "bitmain-antminer-s19k-pro120ths-bitcoin-miner",
       "name": "Bitmain Antminer S19k Pro120TH/s Bitcoin Miner",
-      "new_price_usd": 550.0,
+      "new_price_usd": 310.0,
       "used_price_usd": null,
       "used_source": null
     },
@@ -1432,7 +1432,7 @@
     {
       "slug": "antminer-s19-xp-hydro-bitcoin-miner-257ths",
       "name": "Antminer S19 XP Hydro Bitcoin Miner 257TH/s",
-      "new_price_usd": 1600.0,
+      "new_price_usd": 1000.0,
       "used_price_usd": null,
       "used_source": null
     },
@@ -1922,7 +1922,7 @@
     {
       "slug": "bitmain-antminer-z15-420-ksols-zcash-miner",
       "name": "Bitmain Antminer Z15 420 KSol/s Zcash Miner",
-      "new_price_usd": 6200.0,
+      "new_price_usd": 4100.0,
       "used_price_usd": null,
       "used_source": null
     },
