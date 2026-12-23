@@ -1,45 +1,53 @@
 {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "coins": [
     {
       "symbol": "BTC",
       "name": "Bitcoin",
       "algo": "SHA-256",
-      "price_usd": 44866,
-      "volume_usd": 23769174538.200268,
-      "market_cap_usd": 902773301899.3173
+      "price_usd": 47406,
+      "volume_usd": 34447661550.74856,
+      "market_cap_usd": 953912177655.4843
     },
     {
       "symbol": "ZEC",
       "name": "Zcash",
       "algo": "Equihash",
-      "price_usd": 598.57,
-      "volume_usd": 379681002.2722757,
-      "market_cap_usd": 10239231132.585424
+      "price_usd": 710.06,
+      "volume_usd": 1525633383.4026403,
+      "market_cap_usd": 12135695965.062893
     },
     {
       "symbol": "XMR",
       "name": "Monero",
       "algo": "RandomX",
-      "price_usd": 368.68,
-      "volume_usd": 61125253.46439379,
-      "market_cap_usd": 6948931460.360959
+      "price_usd": 369.33,
+      "volume_usd": 66508666.81270796,
+      "market_cap_usd": 6967434340.675102
     },
     {
       "symbol": "KAS",
       "name": "Kaspa",
       "algo": "kHeavyHash",
-      "price_usd": 0.02098269,
-      "volume_usd": 5314511.307082353,
-      "market_cap_usd": 584949789.6641421
+      "price_usd": 0.02191361,
+      "volume_usd": 10668132.399785113,
+      "market_cap_usd": 611907927.9805658
     },
     {
       "symbol": "ETC",
       "name": "Ethereum Classic",
       "algo": "ETHash",
-      "price_usd": 4.76,
-      "volume_usd": 16294174.765856057,
-      "market_cap_usd": 759179648.900681
+      "price_usd": 4.93,
+      "volume_usd": 18261761.115498465,
+      "market_cap_usd": 785785726.7377955
+    },
+    {
+      "symbol": "LTC",
+      "name": "Litecoin",
+      "algo": "Scrypt",
+      "price_usd": 41.86,
+      "volume_usd": 193447584.5831733,
+      "market_cap_usd": 3263884068.55796
     }
   ]
 }
