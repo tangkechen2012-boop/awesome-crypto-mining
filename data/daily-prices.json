@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "miners": [
     {
       "slug": "goldshell-ze-max-zcash-miner",
@@ -1236,7 +1236,7 @@
     {
       "slug": "ibelink-bm-s3-blake2b-miner-19ths",
       "name": "iBeLink BM-S3 Blake2B Miner 19Th/s",
-      "new_price_usd": 2500.0,
+      "new_price_usd": 2900.0,
       "used_price_usd": null,
       "used_source": null
     },
