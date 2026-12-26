@@ -1,45 +1,61 @@
 {
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "coins": [
     {
       "symbol": "BTC",
       "name": "Bitcoin",
       "algo": "SHA-256",
-      "price_usd": 49640,
-      "volume_usd": 37986806750.234085,
-      "market_cap_usd": 999137264456.2253
+      "price_usd": 49170,
+      "volume_usd": 26321037125.743176,
+      "market_cap_usd": 989131017200.1627
     },
     {
       "symbol": "ZEC",
       "name": "Zcash",
       "algo": "Equihash",
-      "price_usd": 815.28,
-      "volume_usd": 1140096102.0528708,
-      "market_cap_usd": 13943489185.20829
+      "price_usd": 802.89,
+      "volume_usd": 606194253.2152231,
+      "market_cap_usd": 13719742006.86142
     },
     {
       "symbol": "XMR",
       "name": "Monero",
       "algo": "RandomX",
-      "price_usd": 388.81,
-      "volume_usd": 73239123.58074217,
-      "market_cap_usd": 7326988277.117581
+      "price_usd": 400.85,
+      "volume_usd": 82338974.1948492,
+      "market_cap_usd": 7556342724.442198
     },
     {
       "symbol": "KAS",
       "name": "Kaspa",
       "algo": "kHeavyHash",
-      "price_usd": 0.02541795,
-      "volume_usd": 7909516.476594443,
-      "market_cap_usd": 708606931.2729287
+      "price_usd": 0.02405758,
+      "volume_usd": 5102753.821385339,
+      "market_cap_usd": 670439853.943648
     },
     {
       "symbol": "ETC",
       "name": "Ethereum Classic",
       "algo": "ETHash",
-      "price_usd": 5.03,
-      "volume_usd": 18449109.639706947,
-      "market_cap_usd": 801174566.2876986
+      "price_usd": 4.87,
+      "volume_usd": 16154367.771037767,
+      "market_cap_usd": 776297742.8592526
+    },
+    {
+      "symbol": "LTC",
+      "name": "Litecoin",
+      "algo": "Scrypt",
+      "price_usd": 41.56,
+      "volume_usd": 151351165.13407826,
+      "market_cap_usd": 3240364308.846004
+    },
+    {
+      "symbol": "DOGE",
+      "name": "Dogecoin",
+      "algo": "Scrypt",
+      "price_usd": 0.04926365,
+      "volume_usd": 375163260.42050374,
+      "market_cap_usd": 7744616272.732607
     }
   ]
 }
