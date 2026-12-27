@@ -1,61 +1,45 @@
 {
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "coins": [
     {
       "symbol": "BTC",
       "name": "Bitcoin",
       "algo": "SHA-256",
-      "price_usd": 49170,
-      "volume_usd": 26321037125.743176,
-      "market_cap_usd": 989131017200.1627
+      "price_usd": 49570,
+      "volume_usd": 12697554151.937973,
+      "market_cap_usd": 990489583487.9296
     },
     {
       "symbol": "ZEC",
       "name": "Zcash",
       "algo": "Equihash",
-      "price_usd": 802.89,
-      "volume_usd": 606194253.2152231,
-      "market_cap_usd": 13719742006.86142
+      "price_usd": 811.28,
+      "volume_usd": 284228328.5661485,
+      "market_cap_usd": 13750335136.408625
     },
     {
       "symbol": "XMR",
       "name": "Monero",
       "algo": "RandomX",
-      "price_usd": 400.85,
-      "volume_usd": 82338974.1948492,
-      "market_cap_usd": 7556342724.442198
+      "price_usd": 389.5,
+      "volume_usd": 41711519.5358705,
+      "market_cap_usd": 7304332056.037423
     },
     {
       "symbol": "KAS",
       "name": "Kaspa",
       "algo": "kHeavyHash",
-      "price_usd": 0.02405758,
-      "volume_usd": 5102753.821385339,
-      "market_cap_usd": 670439853.943648
+      "price_usd": 0.0244359,
+      "volume_usd": 4011857.076369895,
+      "market_cap_usd": 672666000.0177817
     },
     {
       "symbol": "ETC",
       "name": "Ethereum Classic",
       "algo": "ETHash",
-      "price_usd": 4.87,
-      "volume_usd": 16154367.771037767,
-      "market_cap_usd": 776297742.8592526
-    },
-    {
-      "symbol": "LTC",
-      "name": "Litecoin",
-      "algo": "Scrypt",
-      "price_usd": 41.56,
-      "volume_usd": 151351165.13407826,
-      "market_cap_usd": 3240364308.846004
-    },
-    {
-      "symbol": "DOGE",
-      "name": "Dogecoin",
-      "algo": "Scrypt",
-      "price_usd": 0.04926365,
-      "volume_usd": 375163260.42050374,
-      "market_cap_usd": 7744616272.732607
+      "price_usd": 4.9,
+      "volume_usd": 11739023.91055852,
+      "market_cap_usd": 774450704.7607746
     }
   ]
 }
