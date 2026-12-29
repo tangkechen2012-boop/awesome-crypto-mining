@@ -1,9 +1,9 @@
 {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "miners": [
     {
-      "slug": "goldshell-ze-max-zcash-miner",
-      "name": "Goldshell ZE MAX Zcash Miner",
+      "slug": "goldshell-ze-max-z1-max-zcash-miner",
+      "name": "Goldshell ZE MAX (Z1 MAX) Zcash Miner",
       "new_price_usd": 6500.0,
       "used_price_usd": null,
       "used_source": null
