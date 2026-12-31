@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "miners": [
     {
       "slug": "goldshell-ze-max-z1-max-zcash-miner",
@@ -46,7 +46,7 @@
     {
       "slug": "bitmain-antminer-z15k-zcash-miner",
       "name": "Bitmain Antminer Z15K Zcash Miner",
-      "new_price_usd": 3000.0,
+      "new_price_usd": 3100.0,
       "used_price_usd": null,
       "used_source": null
     },
